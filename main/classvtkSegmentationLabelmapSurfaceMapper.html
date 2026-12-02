@@ -174,6 +174,10 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a045ed01b6abab3d8906db30a1ed4cdf4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a44112b25a1e2528c8fd18dc9a0e47512" id="r_a44112b25a1e2528c8fd18dc9a0e47512"><td class="memItemLeft" align="right" valign="top">virtual double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44112b25a1e2528c8fd18dc9a0e47512">GetSmoothingFactor</a> ()</td></tr>
 <tr class="separator:a44112b25a1e2528c8fd18dc9a0e47512"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a6f2596d4c9b96a367804a0e1183e7ff5" id="r_a6f2596d4c9b96a367804a0e1183e7ff5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6f2596d4c9b96a367804a0e1183e7ff5">HasOpaqueGeometry</a> () override</td></tr>
+<tr class="separator:a6f2596d4c9b96a367804a0e1183e7ff5"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a816ad420b9f11919449f7930f91a139d" id="r_a816ad420b9f11919449f7930f91a139d"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a816ad420b9f11919449f7930f91a139d">HasTranslucentPolygonalGeometry</a> () override</td></tr>
+<tr class="separator:a816ad420b9f11919449f7930f91a139d"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae0ab6ac683255ce4639bcc0f601968d7" id="r_ae0ab6ac683255ce4639bcc0f601968d7"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae0ab6ac683255ce4639bcc0f601968d7">IntersectWithRay</a> (const double p1[3], const double p2[3], double t1, double t2, vtkMatrix4x4 *toWorld, double &amp;t, double xyz[3], double n[3]) override</td></tr>
 <tr class="separator:ae0ab6ac683255ce4639bcc0f601968d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a6e0965fafa4a16be39d04d2a649f3c63" id="r_a6e0965fafa4a16be39d04d2a649f3c63"><td class="memItemLeft" align="right" valign="top">virtual int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e0965fafa4a16be39d04d2a649f3c63">IsA</a> (const char *type)</td></tr>
@@ -276,9 +280,11 @@ Protected Attributes</h2></td></tr>
 <div class="textblock"><p>Render a labelmap as smooth surfaces, computed on the GPU. </p>
 <p>The mapper computes a signed distance field of the labelmap on the GPU (jump flooding algorithm, in fragment shader passes that write 3D texture slices, followed by Gaussian smoothing) and ray casts its zero level set. No polygonal mesh is generated, so the surface is updated quickly when the labelmap changes.</p>
 <p>Labels that are not added by SetLabelColor are treated as background. Model coordinates of the mapper are the IJK coordinates of the labelmap (the actor's matrix is expected to map them to world coordinates).</p>
+<p>All shown segments of the labelmap are rendered by one mapper, each with its own color and opacity. The distance field is that of all shown segments together (their outer surface). Each point of the surface has the color of the segment that it belongs to: colors of neighbor segments are not blended, the seam between two segments is only as wide as a pixel. Where something can be seen through (translucent segments, or a clipped surface that is not capped), the surfaces between segments that touch each other are shown, too: a ray that is inside the surface follows which segment it is in, and each segment is seen as a closed surface of its own opacity. A mapper that has both opaque and translucent segments is rendered in both the opaque and the translucent pass (</p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#a6f2596d4c9b96a367804a0e1183e7ff5">HasOpaqueGeometry</a>, <a class="el" href="#a816ad420b9f11919449f7930f91a139d">HasTranslucentPolygonalGeometry</a>).</dd></dl>
+<p>Segments that overlap are in several labelmaps, each rendered by a mapper. The translucent surfaces of all the mappers in a renderer are composited together, in depth order along each ray, whether or not the renderer uses depth peeling (render passes such as ambient shadows do not): the mapper that is the first to render translucent surfaces in a frame casts the rays of all of them into a joint image and draws it. Up to three faces along a ray are ordered exactly among the mappers, the faces that are farther are composited after them. The joint image is only used if there are several such mappers; it takes 64 bytes per pixel of the view.</p>
 <p>Uses only OpenGL features that are available in both OpenGL 3.2 and OpenGL ES 3.0 (WebGL2), with 16-bit floating-point render targets (EXT_color_buffer_float on WebGL2). </p>
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00044">44</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00060">60</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="a3c5350b744a8479501d1c1455159fdf7" name="a3c5350b744a8479501d1c1455159fdf7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a3c5350b744a8479501d1c1455159fdf7">&#9670;&#160;</a></span>Superclass</h2>
@@ -292,7 +298,7 @@ Protected Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00048">48</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00064">64</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -877,6 +883,57 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
+<a id="a6f2596d4c9b96a367804a0e1183e7ff5" name="a6f2596d4c9b96a367804a0e1183e7ff5"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6f2596d4c9b96a367804a0e1183e7ff5">&#9670;&#160;</a></span>HasOpaqueGeometry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool vtkSegmentationLabelmapSurfaceMapper::HasOpaqueGeometry </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>The mapper has opaque geometry if any shown label is opaque, and translucent geometry if any shown label is translucent. If it has both then the actor renders it in the opaque and in the translucent pass: opaque segments are drawn in the opaque pass (so that they are in the depth buffer, for other translucent geometry and for volume rendering), translucent segments in the translucent pass. </p>
+
+</div>
+</div>
+<a id="a816ad420b9f11919449f7930f91a139d" name="a816ad420b9f11919449f7930f91a139d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a816ad420b9f11919449f7930f91a139d">&#9670;&#160;</a></span>HasTranslucentPolygonalGeometry()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">bool vtkSegmentationLabelmapSurfaceMapper::HasTranslucentPolygonalGeometry </td>
+          <td>(</td>
+          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a id="ae0ab6ac683255ce4639bcc0f601968d7" name="ae0ab6ac683255ce4639bcc0f601968d7"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae0ab6ac683255ce4639bcc0f601968d7">&#9670;&#160;</a></span>IntersectWithRay()</h2>
 
@@ -1356,7 +1413,7 @@ Protected Attributes</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Show the voxels that have the specified label value with the specified color and opacity. Surfaces of segments that touch each other are only shown where they touch if they are in different mappers. </p>
+<p>Show the voxels that have the specified label value (up to 65535) with the specified color and opacity. The opacity is stored in 8 bits: a label is opaque if its opacity is at least 254.5 / 255. Changing the color or the opacity of a shown label does not require any computation (only setting the opacity to or from 0 does, because that changes which segments are shown). </p>
 
 </div>
 </div>
@@ -1401,7 +1458,7 @@ Protected Attributes</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
-<p>The labelmap is downsampled if its distance field would have more voxels than this. Larger values preserve more details, but need more GPU memory: about 11 bytes per voxel while the distance field is computed, 3 bytes per voxel after that. Each mapper instance holds its own distance field and color textures, so the memory is multiplied by the number of mappers that show the same labelmap (the segmentations displayable manager uses one mapper for the opaque segments of a segmentation and one for each distinct translucent opacity). A downsampled voxel is shown if any of its labelmap voxels is shown, which is checked in at most 4 voxels along each axis: if the downsampling factor is above 4 along an axis (labelmap larger than about 1300^3 voxels at the default limit), the block is sampled at evenly spaced voxels and small structures between them may be missed. </p>
+<p>The labelmap is downsampled if its distance field would have more voxels than this. Larger values preserve more details, but need more GPU memory: 8 bytes per voxel (distance, segment, and the other segment and its share near surfaces between segments), and 17 bytes more while the distance field is computed. The memory does not depend on the number of segments or on their opacities. A downsampled voxel is shown if any of its labelmap voxels is shown, which is checked in at most 4 voxels along each axis: if the downsampling factor is above 4 along an axis (labelmap larger than about 1300^3 voxels at the default limit), the block is sampled at evenly spaced voxels and small structures between them may be missed. </p>
 
 </div>
 </div>
@@ -1540,7 +1597,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00147">147</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00171">171</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1564,7 +1621,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00148">148</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00172">172</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1588,7 +1645,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00150">150</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00174">174</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1612,7 +1669,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00146">146</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00170">170</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1636,7 +1693,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00149">149</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00173">173</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1660,7 +1717,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00153">153</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00177">177</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1684,7 +1741,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00154">154</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00178">178</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1708,7 +1765,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00151">151</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00175">175</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1732,7 +1789,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00152">152</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00176">176</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1756,7 +1813,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00145">145</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html#l00169">169</a> of file <a class="el" href="vtkSegmentationLabelmapSurfaceMapper_8h_source.html">vtkSegmentationLabelmapSurfaceMapper.h</a>.</p>
 
 </div>
 </div>
@@ -1766,7 +1823,7 @@ Protected Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Tue Dec 1 2026 15:17:21 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
+Generated on Wed Dec 2 2026 22:21:34 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
 </small></address>
 </div><!-- doc-content -->
 </body>

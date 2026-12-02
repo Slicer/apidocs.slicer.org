@@ -43,11 +43,10 @@ var searchData=
   ['numberofgeneratedcolors_40',['NumberOfGeneratedColors',['../classvtkMRMLSegmentationDisplayNode.html#a658b5506698a190e7f5a3da5cccff4a5',1,'vtkMRMLSegmentationDisplayNode']]],
   ['numberofindependentcomponents_41',['NumberOfIndependentComponents',['../classvtkMRMLVolumePropertyNode.html#ae0c2e1083ba5e83fcdcb761aa20e375f',1,'vtkMRMLVolumePropertyNode']]],
   ['numberofislands_42',['NumberOfIslands',['../classvtkITKIslandMath.html#a40dede3d25b0943a8c50c076a6462f93',1,'vtkITKIslandMath']]],
-  ['numberoflabelmapsurfaceopacitylevels_43',['NumberOfLabelmapSurfaceOpacityLevels',['../classvtkMRMLSegmentationDisplayNode.html#a48f309c992a8f37665d9c29cd621f6a4',1,'vtkMRMLSegmentationDisplayNode']]],
-  ['numberofmajordivisions_44',['NumberOfMajorDivisions',['../structvtkMRMLRulerDisplayableManager_1_1RulerScalePreset.html#af2a038f7551490769fd2e80766504d30',1,'vtkMRMLRulerDisplayableManager::RulerScalePreset']]],
-  ['numberofminordivisions_45',['NumberOfMinorDivisions',['../structvtkMRMLRulerDisplayableManager_1_1RulerScalePreset.html#a053e067a18d4fe26c4a48294bf5ffa1c',1,'vtkMRMLRulerDisplayableManager::RulerScalePreset']]],
-  ['numberofoffsets_46',['NumberOfOffsets',['../classvtkClosedSurfaceToFractionalLabelmapConversionRule.html#a40347b3027cffbbbcbfa25baf80dbf9a',1,'vtkClosedSurfaceToFractionalLabelmapConversionRule']]],
-  ['numberofprocessedfiles_47',['NumberOfProcessedFiles',['../structvtkMRMLFileIOManager_1_1ListProgress.html#a84c09d6938aa189ee9d329c17546775d',1,'vtkMRMLFileIOManager::ListProgress']]],
-  ['numberoftablevalues_48',['NumberOfTableValues',['../classvtkMRMLProceduralColorNode.html#a790a972e7bce9b1173428c09cb5428a9',1,'vtkMRMLProceduralColorNode']]],
-  ['numericindexvaluetolerance_49',['NumericIndexValueTolerance',['../classvtkMRMLSequenceNode.html#ab9579afb3d92620cf7691509d9217256',1,'vtkMRMLSequenceNode']]]
+  ['numberofmajordivisions_43',['NumberOfMajorDivisions',['../structvtkMRMLRulerDisplayableManager_1_1RulerScalePreset.html#af2a038f7551490769fd2e80766504d30',1,'vtkMRMLRulerDisplayableManager::RulerScalePreset']]],
+  ['numberofminordivisions_44',['NumberOfMinorDivisions',['../structvtkMRMLRulerDisplayableManager_1_1RulerScalePreset.html#a053e067a18d4fe26c4a48294bf5ffa1c',1,'vtkMRMLRulerDisplayableManager::RulerScalePreset']]],
+  ['numberofoffsets_45',['NumberOfOffsets',['../classvtkClosedSurfaceToFractionalLabelmapConversionRule.html#a40347b3027cffbbbcbfa25baf80dbf9a',1,'vtkClosedSurfaceToFractionalLabelmapConversionRule']]],
+  ['numberofprocessedfiles_46',['NumberOfProcessedFiles',['../structvtkMRMLFileIOManager_1_1ListProgress.html#a84c09d6938aa189ee9d329c17546775d',1,'vtkMRMLFileIOManager::ListProgress']]],
+  ['numberoftablevalues_47',['NumberOfTableValues',['../classvtkMRMLProceduralColorNode.html#a790a972e7bce9b1173428c09cb5428a9',1,'vtkMRMLProceduralColorNode']]],
+  ['numericindexvaluetolerance_48',['NumericIndexValueTolerance',['../classvtkMRMLSequenceNode.html#ab9579afb3d92620cf7691509d9217256',1,'vtkMRMLSequenceNode']]]
 ];
