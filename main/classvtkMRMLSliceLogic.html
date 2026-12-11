@@ -272,9 +272,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:ac8f998581d56f735b7401c8e45ba0802" id="r_ac8f998581d56f735b7401c8e45ba0802"><td class="memItemLeft" align="right" valign="top">std::vector&lt; <a class="el" href="classvtkMRMLDisplayNode.html">vtkMRMLDisplayNode</a> * &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac8f998581d56f735b7401c8e45ba0802">GetPolyDataDisplayNodes</a> ()</td></tr>
 <tr class="memdesc:ac8f998581d56f735b7401c8e45ba0802"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get all slice displaynodes creating PolyData models like glyphs etc.  <br /></td></tr>
 <tr class="separator:ac8f998581d56f735b7401c8e45ba0802"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a349a2e79adb1f254d5e96b315e208f29" id="r_a349a2e79adb1f254d5e96b315e208f29"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a349a2e79adb1f254d5e96b315e208f29">GetSliceBounds</a> (double sliceBounds[6])</td></tr>
-<tr class="memdesc:a349a2e79adb1f254d5e96b315e208f29"><td class="mdescLeft">&#160;</td><td class="mdescRight">Get the largest slice bounding box for all volumes in layers.  <br /></td></tr>
-<tr class="separator:a349a2e79adb1f254d5e96b315e208f29"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a85e81c09100b43f7d37ae2115b65396e" id="r_a85e81c09100b43f7d37ae2115b65396e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a85e81c09100b43f7d37ae2115b65396e">GetSliceBounds</a> (double sliceBounds[6], bool useVoxelCenter=false)</td></tr>
+<tr class="separator:a85e81c09100b43f7d37ae2115b65396e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a32dbc8f5e0fc3bacf541048810ce1dd8" id="r_a32dbc8f5e0fc3bacf541048810ce1dd8"><td class="memItemLeft" align="right" valign="top"><a class="el" href="classvtkMRMLSliceDisplayNode.html">vtkMRMLSliceDisplayNode</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a32dbc8f5e0fc3bacf541048810ce1dd8">GetSliceDisplayNode</a> ()</td></tr>
 <tr class="memdesc:a32dbc8f5e0fc3bacf541048810ce1dd8"><td class="mdescLeft">&#160;</td><td class="mdescRight">Slice plane display properties.  <br /></td></tr>
 <tr class="separator:a32dbc8f5e0fc3bacf541048810ce1dd8"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -665,7 +664,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00460">460</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00462">462</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -689,7 +688,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00462">462</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00464">464</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -713,7 +712,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00459">459</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00461">461</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -737,7 +736,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00461">461</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00463">463</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -1752,8 +1751,8 @@ Protected Attributes</h2></td></tr>
 
 </div>
 </div>
-<a id="a349a2e79adb1f254d5e96b315e208f29" name="a349a2e79adb1f254d5e96b315e208f29"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a349a2e79adb1f254d5e96b315e208f29">&#9670;&#160;</a></span>GetSliceBounds()</h2>
+<a id="a85e81c09100b43f7d37ae2115b65396e" name="a85e81c09100b43f7d37ae2115b65396e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a85e81c09100b43f7d37ae2115b65396e">&#9670;&#160;</a></span>GetSliceBounds()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -1761,13 +1760,16 @@ Protected Attributes</h2></td></tr>
         <tr>
           <td class="memname">void vtkMRMLSliceLogic::GetSliceBounds </td>
           <td>(</td>
-          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>sliceBounds</em></span>[6]</td><td>)</td>
+          <td class="paramtype">double</td>          <td class="paramname"><span class="paramname"><em>sliceBounds</em></span>[6], </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>useVoxelCenter</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
-
-<p>Get the largest slice bounding box for all volumes in layers. </p>
+<p>Get the largest slice bounding box for all volumes in layers If useVoxelCenter is set to false (default) then bounds of voxel sides are returned (otherwise then bounds of voxels centers are returned). </p>
 
 </div>
 </div>
@@ -3550,7 +3552,7 @@ Protected Attributes</h2></td></tr>
 
 <p>Deprecated. Returns true if the volume's window/level values are editable on the GUI. </p>
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00451">451</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00453">453</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3575,7 +3577,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00466">466</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00468">468</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3599,7 +3601,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00495">495</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00497">497</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3623,7 +3625,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00473">473</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00475">475</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3647,7 +3649,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00474">474</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00476">476</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3671,7 +3673,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00464">464</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00466">466</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3695,7 +3697,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00471">471</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00473">473</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3719,7 +3721,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00472">472</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00474">474</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3743,7 +3745,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00327">327</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00329">329</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3767,7 +3769,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00326">326</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00328">328</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3791,7 +3793,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00325">325</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00327">327</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3816,7 +3818,7 @@ Protected Attributes</h2></td></tr>
 </div><div class="memdoc">
 <p>Default node name suffix for use with volume slice models to distinguish them as built in models rather than user accessible. </p><dl class="section see"><dt>See also</dt><dd><a class="el" href="#a8140886a9a4e3e149355ad1214477d21">IsSliceModelNode</a> </dd></dl>
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00362">362</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00364">364</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3840,7 +3842,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00469">469</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00471">471</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3864,7 +3866,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00477">477</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00479">479</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3888,7 +3890,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00476">476</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00478">478</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3912,7 +3914,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00478">478</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00480">480</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3936,7 +3938,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00468">468</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00470">470</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3960,7 +3962,7 @@ Protected Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00479">479</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkMRMLSliceLogic_8h_source.html#l00481">481</a> of file <a class="el" href="vtkMRMLSliceLogic_8h_source.html">vtkMRMLSliceLogic.h</a>.</p>
 
 </div>
 </div>
@@ -3970,7 +3972,7 @@ Protected Attributes</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Fri Dec 11 2026 13:38:28 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
+Generated on Fri Dec 11 2026 16:17:45 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
 </small></address>
 </div><!-- doc-content -->
 </body>
