@@ -92,8 +92,7 @@ $(function(){ initResizable(false); });
 <a href="#pub-methods">Public Member Functions</a> &#124;
 <a href="#pub-static-methods">Static Public Member Functions</a> &#124;
 <a href="#pro-types">Protected Types</a> &#124;
-<a href="#pro-methods">Protected Member Functions</a> &#124;
-<a href="#pro-static-methods">Static Protected Member Functions</a>  </div>
+<a href="#pro-methods">Protected Member Functions</a>  </div>
   <div class="headertitle"><div class="title">vtkSlicerCLIModuleLogic Class Reference</div></div>
 </div><!--header-->
 <div class="contents">
@@ -198,6 +197,8 @@ Public Member Functions</h2></td></tr>
 <tr class="memitem:a0e33ee51b8a8ba001cb8d3305817ca02" id="r_a0e33ee51b8a8ba001cb8d3305817ca02"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a0e33ee51b8a8ba001cb8d3305817ca02">RedirectModuleStreamsOn</a> ()</td></tr>
 <tr class="memdesc:a0e33ee51b8a8ba001cb8d3305817ca02"><td class="mdescLeft">&#160;</td><td class="mdescRight">For debugging, control redirection of cout and cerr.  <br /></td></tr>
 <tr class="separator:a0e33ee51b8a8ba001cb8d3305817ca02"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ada5241ddef4fad8708eccf7b57b71b92" id="r_ada5241ddef4fad8708eccf7b57b71b92"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ada5241ddef4fad8708eccf7b57b71b92">RescheduleEventsFromCurrentThread</a> (bool reschedule)</td></tr>
+<tr class="separator:ada5241ddef4fad8708eccf7b57b71b92"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a2492d1b3a568b1c070338fea2fcbd4ba" id="r_a2492d1b3a568b1c070338fea2fcbd4ba"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a2492d1b3a568b1c070338fea2fcbd4ba">SetAllowInMemoryTransfer</a> (int value)</td></tr>
 <tr class="separator:a2492d1b3a568b1c070338fea2fcbd4ba"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:af2c1496cd51f69b51541695568adb41d" id="r_af2c1496cd51f69b51541695568adb41d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#af2c1496cd51f69b51541695568adb41d">SetDefaultModuleDescription</a> (const ModuleDescription &amp;moduleDescription)</td></tr>
@@ -247,6 +248,8 @@ Public Member Functions</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-static-methods" name="pub-static-methods"></a>
 Static Public Member Functions</h2></td></tr>
+<tr class="memitem:a6e1367039ca6b329cd453432973f5e37" id="r_a6e1367039ca6b329cd453432973f5e37"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a6e1367039ca6b329cd453432973f5e37">FinishExecutionCallback</a> (vtkObject *caller, unsigned long eid, void *clientData, void *callData)</td></tr>
+<tr class="separator:a6e1367039ca6b329cd453432973f5e37"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae85f6f5e7f1aebf67474291a1ba238eb" id="r_ae85f6f5e7f1aebf67474291a1ba238eb"><td class="memItemLeft" align="right" valign="top">static int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ae85f6f5e7f1aebf67474291a1ba238eb">IsTypeOf</a> (const char *type)</td></tr>
 <tr class="separator:ae85f6f5e7f1aebf67474291a1ba238eb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7561b97dd7733eeab8b3d124e4328cff" id="r_a7561b97dd7733eeab8b3d124e4328cff"><td class="memItemLeft" align="right" valign="top">static <a class="el" href="classvtkSlicerCLIModuleLogic.html">vtkSlicerCLIModuleLogic</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a7561b97dd7733eeab8b3d124e4328cff">New</a> ()</td></tr>
@@ -285,19 +288,19 @@ Protected Types</h2></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-methods" name="pro-methods"></a>
 Protected Member Functions</h2></td></tr>
-<tr class="memitem:a20c4ba88731e8afaac4e4dce8c6f8b34" id="r_a20c4ba88731e8afaac4e4dce8c6f8b34"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a20c4ba88731e8afaac4e4dce8c6f8b34">AddCompleteModelHierarchyToMiniScene</a> (<a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *, <a class="el" href="classvtkMRMLModelHierarchyNode.html">vtkMRMLModelHierarchyNode</a> *, MRMLIDMap *sceneToMiniSceneMap, std::set&lt; std::string &gt; &amp;filesToDelete)</td></tr>
-<tr class="separator:a20c4ba88731e8afaac4e4dce8c6f8b34"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a07b9ce96ca5df5c8ae94040ee83b3062" id="r_a07b9ce96ca5df5c8ae94040ee83b3062"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a07b9ce96ca5df5c8ae94040ee83b3062">ApplyTask</a> (void *clientdata)</td></tr>
-<tr class="separator:a07b9ce96ca5df5c8ae94040ee83b3062"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a62c8a9a9960b12dce97237280e95c0bb" id="r_a62c8a9a9960b12dce97237280e95c0bb"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a62c8a9a9960b12dce97237280e95c0bb">AddCompleteModelHierarchyToMiniScene</a> (<a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *, <a class="el" href="classvtkMRMLModelHierarchyNode.html">vtkMRMLModelHierarchyNode</a> *, std::map&lt; std::string, std::string &gt; *sceneToMiniSceneMap, std::set&lt; std::string &gt; &amp;filesToDelete, const std::string &amp;executionTag)</td></tr>
+<tr class="separator:a62c8a9a9960b12dce97237280e95c0bb"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a908d5e2a4baa2c82ddfe11f18b528b83" id="r_a908d5e2a4baa2c82ddfe11f18b528b83"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a908d5e2a4baa2c82ddfe11f18b528b83">AutoRun</a> (<a class="el" href="classvtkMRMLCommandLineModuleNode.html">vtkMRMLCommandLineModuleNode</a> *cliNode)</td></tr>
 <tr class="memdesc:a908d5e2a4baa2c82ddfe11f18b528b83"><td class="mdescLeft">&#160;</td><td class="mdescRight">Call apply because the node requests it.  <br /></td></tr>
 <tr class="separator:a908d5e2a4baa2c82ddfe11f18b528b83"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3b9a328690cb91e74dffe26765187c74" id="r_a3b9a328690cb91e74dffe26765187c74"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3b9a328690cb91e74dffe26765187c74">ConstructTemporaryFileName</a> (const std::string &amp;tag, const std::string &amp;type, const std::string &amp;name, const std::vector&lt; std::string &gt; &amp;extensions, <a class="el" href="#abcb1092dbcaa7368c55691b0aa4f10ea">CommandLineModuleType</a> commandType)</td></tr>
-<tr class="separator:a3b9a328690cb91e74dffe26765187c74"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a1f5bf964070137c0523e8173afd49dc1" id="r_a1f5bf964070137c0523e8173afd49dc1"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a1f5bf964070137c0523e8173afd49dc1">ConstructTemporarySceneFileName</a> (<a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *scene)</td></tr>
-<tr class="separator:a1f5bf964070137c0523e8173afd49dc1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a089aa26653c7cb67c32470e5f689209b" id="r_a089aa26653c7cb67c32470e5f689209b"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a089aa26653c7cb67c32470e5f689209b">ConstructTemporaryFileName</a> (const std::string &amp;tag, const std::string &amp;type, const std::string &amp;name, const std::vector&lt; std::string &gt; &amp;extensions, <a class="el" href="#abcb1092dbcaa7368c55691b0aa4f10ea">CommandLineModuleType</a> commandType, const std::string &amp;executionTag=&quot;&quot;)</td></tr>
+<tr class="separator:a089aa26653c7cb67c32470e5f689209b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8bfea0699205acfa5f08f7016178b835" id="r_a8bfea0699205acfa5f08f7016178b835"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a8bfea0699205acfa5f08f7016178b835">ConstructTemporarySceneFileName</a> (<a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *scene, const std::string &amp;executionTag=&quot;&quot;)</td></tr>
+<tr class="separator:a8bfea0699205acfa5f08f7016178b835"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afe1c0c09133b629985c0eaebbf8dba54" id="r_afe1c0c09133b629985c0eaebbf8dba54"><td class="memItemLeft" align="right" valign="top">std::string&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afe1c0c09133b629985c0eaebbf8dba54">FindHiddenNodeID</a> (const ModuleDescription &amp;d, const ModuleParameter &amp;p)</td></tr>
 <tr class="separator:afe1c0c09133b629985c0eaebbf8dba54"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:afa4161323b1a601aee269534b3b08cca" id="r_afa4161323b1a601aee269534b3b08cca"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afa4161323b1a601aee269534b3b08cca">FinishExecution</a> (<a class="el" href="classvtkSlicerCLIExecution.html">vtkSlicerCLIExecution</a> *execution)</td></tr>
+<tr class="separator:afa4161323b1a601aee269534b3b08cca"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a70b93b3d42058c8ee2f0c669e42f033e" id="r_a70b93b3d42058c8ee2f0c669e42f033e"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a70b93b3d42058c8ee2f0c669e42f033e">GetCoordinateSystemFromString</a> (const char *coordinateSystemStr) const</td></tr>
 <tr class="separator:a70b93b3d42058c8ee2f0c669e42f033e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ac7a70064eb591caaf1b6695909012cfb" id="r_ac7a70064eb591caaf1b6695909012cfb"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac7a70064eb591caaf1b6695909012cfb">IsCommandLineModuleNodeUpdatingDisplay</a> (<a class="el" href="classvtkMRMLCommandLineModuleNode.html">vtkMRMLCommandLineModuleNode</a> *commandLineModuleNode) const</td></tr>
@@ -305,6 +308,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:aa79885c1ce08de4a8c4e305977aadfd9" id="r_aa79885c1ce08de4a8c4e305977aadfd9"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#aa79885c1ce08de4a8c4e305977aadfd9">OnMRMLSceneNodeAdded</a> (<a class="el" href="classvtkMRMLNode.html">vtkMRMLNode</a> *node) override</td></tr>
 <tr class="memdesc:aa79885c1ce08de4a8c4e305977aadfd9"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reimplemented for AutoRun mode.  <br /></td></tr>
 <tr class="separator:aa79885c1ce08de4a8c4e305977aadfd9"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ac028393e31eaaac95a79832891d314da" id="r_ac028393e31eaaac95a79832891d314da"><td class="memItemLeft" align="right" valign="top">vtkSmartPointer&lt; <a class="el" href="classvtkSlicerCLIExecution.html">vtkSlicerCLIExecution</a> &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ac028393e31eaaac95a79832891d314da">PrepareExecution</a> (<a class="el" href="classvtkMRMLCommandLineModuleNode.html">vtkMRMLCommandLineModuleNode</a> *node)</td></tr>
+<tr class="separator:ac028393e31eaaac95a79832891d314da"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afb94c5e96eed6fa5fe9303b2b5fbaa4b" id="r_afb94c5e96eed6fa5fe9303b2b5fbaa4b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#afb94c5e96eed6fa5fe9303b2b5fbaa4b">ProcessMRMLLogicsEvents</a> (vtkObject *, long unsigned int, void *) override</td></tr>
 <tr class="memdesc:afb94c5e96eed6fa5fe9303b2b5fbaa4b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reimplemented to observe <a class="el" href="classvtkSlicerApplicationLogic.html">vtkSlicerApplicationLogic</a>.  <br /></td></tr>
 <tr class="separator:afb94c5e96eed6fa5fe9303b2b5fbaa4b"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -415,12 +420,8 @@ Protected Member Functions</h2></td></tr>
 <tr class="memitem:a417c9d98b17e68087d1263b95d4003d8 inherit pro_methods_classvtkMRMLAbstractLogic" id="r_a417c9d98b17e68087d1263b95d4003d8"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLAbstractLogic.html#a417c9d98b17e68087d1263b95d4003d8">~vtkMRMLAbstractLogic</a> () override</td></tr>
 <tr class="separator:a417c9d98b17e68087d1263b95d4003d8 inherit pro_methods_classvtkMRMLAbstractLogic"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pro-static-methods" name="pro-static-methods"></a>
-Static Protected Member Functions</h2></td></tr>
-<tr class="memitem:a698767ca08a07068cf3b6fa90f75c1e1" id="r_a698767ca08a07068cf3b6fa90f75c1e1"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a698767ca08a07068cf3b6fa90f75c1e1">ProgressCallback</a> (void *)</td></tr>
-<tr class="separator:a698767ca08a07068cf3b6fa90f75c1e1"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:ad059848e2146d56dfb5f66bfd4a93ea1" id="r_ad059848e2146d56dfb5f66bfd4a93ea1"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ad059848e2146d56dfb5f66bfd4a93ea1">RemoveProgressInfoFromProcessOutput</a> (std::string &amp;text)</td></tr>
-<tr class="separator:ad059848e2146d56dfb5f66bfd4a93ea1"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="inherited" name="inherited"></a>
+Additional Inherited Members</h2></td></tr>
 <tr class="inherit_header pro_static_methods_classvtkMRMLAbstractLogic"><td colspan="2" onclick="javascript:dynsection.toggleInherit('pro_static_methods_classvtkMRMLAbstractLogic')"><img src="closed.png" alt="-"/>&#160;Static Protected Member Functions inherited from <a class="el" href="classvtkMRMLAbstractLogic.html">vtkMRMLAbstractLogic</a></td></tr>
 <tr class="memitem:a5af15efe0f8421ef6de4f3168830e3f7 inherit pro_static_methods_classvtkMRMLAbstractLogic" id="r_a5af15efe0f8421ef6de4f3168830e3f7"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLAbstractLogic.html#a5af15efe0f8421ef6de4f3168830e3f7">MRMLLogicsCallback</a> (vtkObject *caller, unsigned long eid, void *clientData, void *callData)</td></tr>
 <tr class="memdesc:a5af15efe0f8421ef6de4f3168830e3f7 inherit pro_static_methods_classvtkMRMLAbstractLogic"><td class="mdescLeft">&#160;</td><td class="mdescRight">MRMLLogicCallback is a static function to relay modified events from the logics.  <br /></td></tr>
@@ -435,7 +436,7 @@ Static Protected Member Functions</h2></td></tr>
 <div class="textblock"><p>Logic for running CLI. </p>
 <p><a class="el" href="classvtkSlicerCLIModuleLogic.html" title="Logic for running CLI.">vtkSlicerCLIModuleLogic</a> logic allows to run a either synchronously or asynchronously CLI using parameters of a <em class="arg"><a class="el" href="classvtkMRMLCommandLineModuleNode.html" title="MRML node for representing the parameters allowing to run a command line interface module (CLI)....">vtkMRMLCommandLineModuleNode</a></em>. While a CLI module logic can run any CLI node, the logic can uniquely be assigned a specific CLI by setting a DefaultModuleDescription. </p>
 
-<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00040">40</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00045">45</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
 </div><h2 class="groupheader">Member Typedef Documentation</h2>
 <a id="af27ea926e8b1841e1bf6ad8736e0a331" name="af27ea926e8b1841e1bf6ad8736e0a331"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af27ea926e8b1841e1bf6ad8736e0a331">&#9670;&#160;</a></span>Superclass</h2>
@@ -449,7 +450,7 @@ Static Protected Member Functions</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00051">51</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00056">56</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
 
 </div>
 </div>
@@ -471,7 +472,7 @@ Static Protected Member Functions</h2></td></tr>
 <tr><td class="fieldname"><a id="abcb1092dbcaa7368c55691b0aa4f10eaa2d8d4527d31699561bd6ac82ef4e8628" name="abcb1092dbcaa7368c55691b0aa4f10eaa2d8d4527d31699561bd6ac82ef4e8628"></a>PythonModule&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00043">43</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00048">48</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
 
 </div>
 </div>
@@ -500,13 +501,13 @@ Static Protected Member Functions</h2></td></tr>
 <tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="ae9b6e599dff03a10fb1e794ac1502092a735a4cd8fa26b9694180c186ee1ed4dd" name="ae9b6e599dff03a10fb1e794ac1502092a735a4cd8fa26b9694180c186ee1ed4dd"></a>RequestHierarchyEditEvent&#160;</td><td class="fielddoc"></td></tr>
 </table>
 
-<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00167">167</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00187">187</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
 
 </div>
 </div>
 <h2 class="groupheader">Member Function Documentation</h2>
-<a id="a20c4ba88731e8afaac4e4dce8c6f8b34" name="a20c4ba88731e8afaac4e4dce8c6f8b34"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a20c4ba88731e8afaac4e4dce8c6f8b34">&#9670;&#160;</a></span>AddCompleteModelHierarchyToMiniScene()</h2>
+<a id="a62c8a9a9960b12dce97237280e95c0bb" name="a62c8a9a9960b12dce97237280e95c0bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a62c8a9a9960b12dce97237280e95c0bb">&#9670;&#160;</a></span>AddCompleteModelHierarchyToMiniScene()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -527,12 +528,17 @@ Static Protected Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">MRMLIDMap *</td>          <td class="paramname"><span class="paramname"><em>sceneToMiniSceneMap</em></span>, </td>
+          <td class="paramtype">std::map&lt; std::string, std::string &gt; *</td>          <td class="paramname"><span class="paramname"><em>sceneToMiniSceneMap</em></span>, </td>
         </tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">std::set&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>filesToDelete</em></span>&#160;)</td>
+          <td class="paramtype">std::set&lt; std::string &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>filesToDelete</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>executionTag</em></span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -562,7 +568,7 @@ Static Protected Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Schedules the command line module to run. The CLI is scheduled to be run in a separate thread. This methods is non blocking and returns immediately. If <em class="arg">updateDisplay</em> is 'true' the selection node will be updated with the the created nodes, which would automatically select the created nodes in the node selectors. </p>
+<p>Schedules the command line module to run. The CLI is scheduled to be run in a separate thread. This method prepares the execution (it writes the input data to files) and then it returns, without waiting for the module to be executed. If <em class="arg">updateDisplay</em> is 'true' the selection node will be updated with the the created nodes, which would automatically select the created nodes in the node selectors. If the node is still being executed then that execution is cancelled (the node status is set to Cancelled) and then the module is executed again. </p>
 
 </div>
 </div>
@@ -584,32 +590,7 @@ Static Protected Member Functions</h2></td></tr>
         </tr>
       </table>
 </div><div class="memdoc">
-<p>Don't start the CLI in a separate thread, but run it in the main thread. This methods is blocking until the CLI finishes to execute, the UI being frozen until that time. If <em class="arg">updateDisplay</em> is 'true' the selection node will be updated with the the created nodes, which would automatically select the created nodes in the node selectors. </p>
-
-</div>
-</div>
-<a id="a07b9ce96ca5df5c8ae94040ee83b3062" name="a07b9ce96ca5df5c8ae94040ee83b3062"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a07b9ce96ca5df5c8ae94040ee83b3062">&#9670;&#160;</a></span>ApplyTask()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">void vtkSlicerCLIModuleLogic::ApplyTask </td>
-          <td>(</td>
-          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>clientdata</em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
+<p>Don't start the CLI in a separate thread, but run it in the main thread. This methods is blocking until the CLI finishes to execute, the UI being frozen until that time. If <em class="arg">updateDisplay</em> is 'true' the selection node will be updated with the the created nodes, which would automatically select the created nodes in the node selectors. If the node is still being executed then that execution is cancelled first (this method waits until it is stopped). </p>
 
 </div>
 </div>
@@ -640,8 +621,8 @@ Static Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a3b9a328690cb91e74dffe26765187c74" name="a3b9a328690cb91e74dffe26765187c74"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3b9a328690cb91e74dffe26765187c74">&#9670;&#160;</a></span>ConstructTemporaryFileName()</h2>
+<a id="a089aa26653c7cb67c32470e5f689209b" name="a089aa26653c7cb67c32470e5f689209b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a089aa26653c7cb67c32470e5f689209b">&#9670;&#160;</a></span>ConstructTemporaryFileName()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -672,7 +653,12 @@ Static Protected Member Functions</h2></td></tr>
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype"><a class="el" href="#abcb1092dbcaa7368c55691b0aa4f10ea">CommandLineModuleType</a></td>          <td class="paramname"><span class="paramname"><em>commandType</em></span>&#160;)</td>
+          <td class="paramtype"><a class="el" href="#abcb1092dbcaa7368c55691b0aa4f10ea">CommandLineModuleType</a></td>          <td class="paramname"><span class="paramname"><em>commandType</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>executionTag</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -684,8 +670,8 @@ Static Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a1f5bf964070137c0523e8173afd49dc1" name="a1f5bf964070137c0523e8173afd49dc1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a1f5bf964070137c0523e8173afd49dc1">&#9670;&#160;</a></span>ConstructTemporarySceneFileName()</h2>
+<a id="a8bfea0699205acfa5f08f7016178b835" name="a8bfea0699205acfa5f08f7016178b835"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8bfea0699205acfa5f08f7016178b835">&#9670;&#160;</a></span>ConstructTemporarySceneFileName()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -696,8 +682,12 @@ Static Protected Member Functions</h2></td></tr>
         <tr>
           <td class="memname">std::string vtkSlicerCLIModuleLogic::ConstructTemporarySceneFileName </td>
           <td>(</td>
-          <td class="paramtype"><a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *</td>          <td class="paramname"><span class="paramname"><em>scene</em></span></td><td>)</td>
+          <td class="paramtype"><a class="el" href="classvtkMRMLScene.html">vtkMRMLScene</a> *</td>          <td class="paramname"><span class="paramname"><em>scene</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
           <td></td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>executionTag</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;&quot;</span>&#160;)</td>
         </tr>
       </table>
   </td>
@@ -823,6 +813,72 @@ Static Protected Member Functions</h2></td></tr>
   </tr>
 </table>
 </div><div class="memdoc">
+
+</div>
+</div>
+<a id="afa4161323b1a601aee269534b3b08cca" name="afa4161323b1a601aee269534b3b08cca"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#afa4161323b1a601aee269534b3b08cca">&#9670;&#160;</a></span>FinishExecution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void vtkSlicerCLIModuleLogic::FinishExecution </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classvtkSlicerCLIExecution.html">vtkSlicerCLIExecution</a> *</td>          <td class="paramname"><span class="paramname"><em>execution</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Request loading of the results of the module into the scene. It must be called in the main thread, after the execution is completed. </p>
+
+</div>
+</div>
+<a id="a6e1367039ca6b329cd453432973f5e37" name="a6e1367039ca6b329cd453432973f5e37"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a6e1367039ca6b329cd453432973f5e37">&#9670;&#160;</a></span>FinishExecutionCallback()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">static void vtkSlicerCLIModuleLogic::FinishExecutionCallback </td>
+          <td>(</td>
+          <td class="paramtype">vtkObject *</td>          <td class="paramname"><span class="paramname"><em>caller</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">unsigned long</td>          <td class="paramname"><span class="paramname"><em>eid</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>clientData</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em>callData</em></span>&#160;)</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel static">static</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Callback that finishes an execution in the main thread: requests loading of the results of the module into the scene. Client data is the execution (<a class="el" href="classvtkSlicerCLIExecution.html" title="Runs a prepared CLI module once and reports its status and output.">vtkSlicerCLIExecution</a>). </p><dl class="section note"><dt>Note</dt><dd>It is called by <a class="el" href="classvtkSlicerCLIExecution.html" title="Runs a prepared CLI module once and reports its status and output.">vtkSlicerCLIExecution</a>, it is not intended to be used by other classes. </dd></dl>
 
 </div>
 </div>
@@ -1130,6 +1186,32 @@ Static Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
+<a id="ac028393e31eaaac95a79832891d314da" name="ac028393e31eaaac95a79832891d314da"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ac028393e31eaaac95a79832891d314da">&#9670;&#160;</a></span>PrepareExecution()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">vtkSmartPointer&lt; <a class="el" href="classvtkSlicerCLIExecution.html">vtkSlicerCLIExecution</a> &gt; vtkSlicerCLIModuleLogic::PrepareExecution </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classvtkMRMLCommandLineModuleNode.html">vtkMRMLCommandLineModuleNode</a> *</td>          <td class="paramname"><span class="paramname"><em>node</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel protected">protected</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<p>Prepare execution of the module: write the input data to files and build the command line. It must be called in the main thread, because it uses the scene and the nodes. Returns nullptr if the module cannot be executed. </p>
+
+</div>
+</div>
 <a id="af13a0a9e0f8b9e609dc5c31c96ca89b4" name="af13a0a9e0f8b9e609dc5c31c96ca89b4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#af13a0a9e0f8b9e609dc5c31c96ca89b4">&#9670;&#160;</a></span>PrintSelf()</h2>
 
@@ -1191,7 +1273,7 @@ Static Protected Member Functions</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00084">84</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html#l00089">89</a> of file <a class="el" href="vtkSlicerCLIModuleLogic_8h_source.html">vtkSlicerCLIModuleLogic.h</a>.</p>
 
 </div>
 </div>
@@ -1269,31 +1351,6 @@ Static Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="a698767ca08a07068cf3b6fa90f75c1e1" name="a698767ca08a07068cf3b6fa90f75c1e1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a698767ca08a07068cf3b6fa90f75c1e1">&#9670;&#160;</a></span>ProgressCallback()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void vtkSlicerCLIModuleLogic::ProgressCallback </td>
-          <td>(</td>
-          <td class="paramtype">void *</td>          <td class="paramname"><span class="paramname"><em></em></span></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-</div>
-</div>
 <a id="abff5756501435a0453145da24989d9b3" name="abff5756501435a0453145da24989d9b3"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#abff5756501435a0453145da24989d9b3">&#9670;&#160;</a></span>RedirectModuleStreamsOff()</h2>
 
@@ -1346,29 +1403,21 @@ Static Protected Member Functions</h2></td></tr>
 
 </div>
 </div>
-<a id="ad059848e2146d56dfb5f66bfd4a93ea1" name="ad059848e2146d56dfb5f66bfd4a93ea1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ad059848e2146d56dfb5f66bfd4a93ea1">&#9670;&#160;</a></span>RemoveProgressInfoFromProcessOutput()</h2>
+<a id="ada5241ddef4fad8708eccf7b57b71b92" name="ada5241ddef4fad8708eccf7b57b71b92"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ada5241ddef4fad8708eccf7b57b71b92">&#9670;&#160;</a></span>RescheduleEventsFromCurrentThread()</h2>
 
 <div class="memitem">
 <div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">static void vtkSlicerCLIModuleLogic::RemoveProgressInfoFromProcessOutput </td>
+          <td class="memname">void vtkSlicerCLIModuleLogic::RescheduleEventsFromCurrentThread </td>
           <td>(</td>
-          <td class="paramtype">std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>text</em></span></td><td>)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>reschedule</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel static">static</span><span class="mlabel protected">protected</span></span>  </td>
-  </tr>
-</table>
 </div><div class="memdoc">
-<p>Remove progress reporting information from process output (XML data elements, such as filter-progress, filter-stage-progress, filter-name, filter-comment) </p>
+<p>Start/stop rescheduling events of the output nodes that are invoked in the current thread to the main thread. It is used while an in-process module is running. </p><dl class="section note"><dt>Note</dt><dd>It is called by <a class="el" href="classvtkSlicerCLIExecution.html" title="Runs a prepared CLI module once and reports its status and output.">vtkSlicerCLIExecution</a>, it is not intended to be used by other classes. </dd></dl>
 
 </div>
 </div>
@@ -1571,7 +1620,7 @@ Static Protected Member Functions</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Wed Dec 30 2026 14:02:23 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
+Generated on Wed Dec 30 2026 14:51:11 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
 </small></address>
 </div><!-- doc-content -->
 </body>

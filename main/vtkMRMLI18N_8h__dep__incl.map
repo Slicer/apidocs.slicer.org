@@ -1,106 +1,107 @@
 <map id="Libs/MRML/Core/vtkMRMLI18N.h" name="Libs/MRML/Core/vtkMRMLI18N.h">
-<area shape="rect" id="Node000001" title=" " alt="" coords="5278,5,5510,33"/>
-<area shape="rect" id="Node000002" href="$vtkMRMLNode_8h.html" title=" " alt="" coords="5276,81,5512,109"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="5396,47,5396,82,5392,79,5392,51"/>
-<area shape="rect" id="Node000003" href="$vtkDataIOManagerLogic_8h.html" title=" " alt="" coords="987,165,1206,210"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="5258,96,4405,102,3142,110,2500,118,1928,128,1481,142,1323,150,1218,159,1175,167,1174,162,1217,154,1323,145,1481,137,1928,123,2500,112,3142,105,4404,96,5263,96"/>
-<area shape="rect" id="Node000004" href="$vtkMRMLCommandLineModuleNode_8h.html" title=" " alt="" coords="2145,165,2392,210"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="5257,98,3735,119,2895,137,2587,147,2405,159,2357,167,2356,162,2404,154,2587,142,2894,131,3735,114,5262,97"/>
-<area shape="rect" id="Node000007" href="$vtkMRMLAbstractLayoutNode_8h.html" title=" " alt="" coords="3220,165,3466,210"/>
-<area shape="poly" id="edge6_Node000002_Node000007" title=" " alt="" coords="5257,97,4961,103,4547,113,4074,130,3593,159,3466,172,3466,167,3592,154,4073,125,4547,107,4961,98,5263,97"/>
-<area shape="rect" id="Node000010" href="$vtkMRMLAbstractViewNode_8h.html" title=" " alt="" coords="3604,165,3850,210"/>
-<area shape="poly" id="edge8_Node000002_Node000010" title=" " alt="" coords="5257,99,4544,120,4154,137,3992,148,3869,159,3820,167,3820,162,3868,154,3992,142,4153,132,4544,115,5263,98"/>
-<area shape="rect" id="Node000013" href="$vtkMRMLCrosshairNode_8h.html" title=" " alt="" coords="3668,359,3920,404"/>
-<area shape="poly" id="edge21_Node000002_Node000013" title=" " alt="" coords="5258,97,4906,103,4470,112,4266,120,4093,130,3970,143,3932,151,3914,159,3892,190,3890,202,3893,211,3901,219,3914,225,3953,234,4006,237,4069,237,4214,229,4360,222,4424,222,4478,226,4518,235,4533,242,4543,252,4547,264,4545,278,4537,294,4522,313,4492,329,4438,341,4280,361,4092,373,3920,380,3920,374,4091,368,4279,355,4437,336,4491,324,4519,309,4532,292,4540,277,4542,265,4538,255,4530,247,4517,240,4477,231,4424,227,4360,227,4215,235,4070,242,4006,243,3952,239,3912,230,3898,223,3889,214,3885,202,3887,188,3911,155,3931,146,3969,138,4092,125,4265,114,4470,107,4906,97,5263,97"/>
-<area shape="rect" id="Node000051" href="$vtkMRMLClipNode_8h.html" title=" " alt="" coords="3925,165,4140,210"/>
-<area shape="poly" id="edge16_Node000002_Node000051" title=" " alt="" coords="5257,100,4681,122,4375,138,4248,148,4152,159,4110,167,4110,162,4151,154,4248,143,4374,133,4681,116,5263,99"/>
-<area shape="rect" id="Node000055" href="$vtkMRMLCoreTestingMacros_8h.html" title=" " alt="" coords="4164,165,4384,210"/>
-<area shape="poly" id="edge20_Node000002_Node000055" title=" " alt="" coords="5257,97,5087,104,4871,113,4634,131,4397,159,4355,167,4354,162,4396,154,4634,126,4871,108,5087,98,5263,97"/>
-<area shape="rect" id="Node000056" href="$vtkMRMLDisplayNode_8h.html" title=" " alt="" coords="1230,165,1470,210"/>
-<area shape="poly" id="edge22_Node000002_Node000056" title=" " alt="" coords="5257,97,4719,103,3886,112,2892,130,1871,159,1470,181,1470,175,1871,154,2892,124,3886,106,4719,97,5263,96"/>
-<area shape="rect" id="Node000098" href="$vtkMRMLHierarchyNode_8h.html" title=" " alt="" coords="4408,165,4662,210"/>
-<area shape="poly" id="edge31_Node000002_Node000098" title=" " alt="" coords="5263,102,4989,124,4831,139,4674,159,4629,167,4629,162,4673,154,4831,134,4989,119,5258,103"/>
-<area shape="rect" id="Node000103" href="$vtkMRMLInteractionNode_8h.html" title=" " alt="" coords="4686,165,4947,210"/>
-<area shape="poly" id="edge32_Node000002_Node000103" title=" " alt="" coords="5272,111,5120,134,4958,159,4916,167,4916,162,4957,154,5120,129,5267,111"/>
-<area shape="rect" id="Node000104" href="$vtkMRMLMeasurement_8h.html" title=" " alt="" coords="4970,174,5263,201"/>
-<area shape="poly" id="edge33_Node000002_Node000104" title=" " alt="" coords="5342,113,5157,176,5156,170,5337,114"/>
-<area shape="rect" id="Node000126" href="$vtkMRMLPlotChartNode_8h.html" title=" " alt="" coords="5286,165,5502,210"/>
-<area shape="poly" id="edge34_Node000002_Node000126" title=" " alt="" coords="5396,122,5396,166,5392,163,5392,126"/>
-<area shape="rect" id="Node000127" href="$vtkMRMLPlotSeriesNode_8h.html" title=" " alt="" coords="5526,165,5742,210"/>
-<area shape="poly" id="edge35_Node000002_Node000127" title=" " alt="" coords="5443,112,5579,165,5573,164,5442,117"/>
-<area shape="rect" id="Node000128" href="$vtkMRMLROIListNode_8h.html" title=" " alt="" coords="5765,165,6001,210"/>
-<area shape="poly" id="edge36_Node000002_Node000128" title=" " alt="" coords="5496,109,5754,154,5794,165,5789,164,5753,159,5495,114"/>
-<area shape="rect" id="Node000129" href="$vtkMRMLScriptedModuleNode_8h.html" title=" " alt="" coords="6026,165,6269,210"/>
-<area shape="poly" id="edge37_Node000002_Node000129" title=" " alt="" coords="5528,102,5756,121,5886,136,6014,154,6059,165,6054,164,6013,159,5885,141,5755,127,5528,107"/>
-<area shape="rect" id="Node000130" href="$vtkMRMLSelectionNode_8h.html" title=" " alt="" coords="6293,165,6543,210"/>
-<area shape="poly" id="edge38_Node000002_Node000130" title=" " alt="" coords="5527,97,5870,113,6076,130,6281,154,6328,165,6323,164,6280,159,6075,135,5869,119,5527,102"/>
-<area shape="rect" id="Node000131" href="$vtkMRMLSliceCompositeNode_8h.html" title=" " alt="" coords="6567,165,6788,210"/>
-<area shape="poly" id="edge39_Node000002_Node000131" title=" " alt="" coords="5528,93,5728,95,5984,103,6270,122,6414,136,6556,154,6600,165,6594,164,6555,159,6414,141,6269,127,5984,109,5728,100,5528,98"/>
-<area shape="rect" id="Node000161" href="$vtkMRMLSnapshotClipNode_8h.html" title=" " alt="" coords="6813,165,7063,210"/>
-<area shape="poly" id="edge40_Node000002_Node000161" title=" " alt="" coords="5527,96,6186,116,6541,133,6688,143,6801,154,6850,165,6845,164,6800,159,6688,148,6541,138,6185,121,5527,102"/>
-<area shape="rect" id="Node000162" href="$vtkMRMLStorableNode_8h.html" title=" " alt="" coords="7088,165,7332,210"/>
-<area shape="poly" id="edge41_Node000002_Node000162" title=" " alt="" coords="5527,95,5872,101,6318,112,6756,130,6937,141,7076,154,7125,165,7119,164,7075,159,6937,146,6756,135,6318,118,5872,106,5527,101"/>
-<area shape="rect" id="Node000210" href="$vtkMRMLStorageNode_8h.html" title=" " alt="" coords="2416,165,2657,210"/>
-<area shape="poly" id="edge42_Node000002_Node000210" title=" " alt="" coords="5258,97,4292,114,3621,132,2935,159,2657,178,2657,173,2935,154,3621,127,4292,109,5263,97"/>
-<area shape="rect" id="Node000087" href="$vtkMRMLStreamingVolumeNode_8h.html" title=" " alt="" coords="2393,266,2650,311"/>
-<area shape="poly" id="edge45_Node000002_Node000087" title=" " alt="" coords="5258,97,4823,104,4231,114,3641,132,3395,144,3209,159,3042,182,2878,211,2611,268,2610,263,2877,206,3041,177,3208,154,3395,139,3640,127,4231,109,4823,99,5263,97"/>
-<area shape="rect" id="Node000242" href="$vtkMRMLSubjectHierarchyNode_8h.html" title=" " alt="" coords="1883,165,2121,210"/>
-<area shape="poly" id="edge46_Node000002_Node000242" title=" " alt="" coords="5257,97,4573,105,3599,117,2673,135,2333,146,2133,159,2086,167,2086,162,2132,154,2333,141,2673,129,3599,111,4573,100,5263,97"/>
-<area shape="rect" id="Node000271" href="$vtkMRMLUnitNode_8h.html" title=" " alt="" coords="7356,165,7573,210"/>
-<area shape="poly" id="edge48_Node000002_Node000271" title=" " alt="" coords="5527,94,5922,97,6446,107,6966,125,7181,138,7345,154,7390,165,7384,164,7344,159,7181,143,6965,130,6446,112,5922,103,5527,99"/>
-<area shape="rect" id="Node000272" href="$vtkMRMLInteractionWidget_8h.html" title=" " alt="" coords="7598,165,7827,210"/>
-<area shape="poly" id="edge49_Node000002_Node000272" title=" " alt="" coords="5527,94,5966,96,6561,105,7153,123,7399,137,7586,154,7633,165,7628,164,7585,159,7399,142,7153,128,6561,110,5966,102,5528,99"/>
-<area shape="rect" id="Node000275" href="$qMRMLCheckableNodeComboBox_8h.html" title=" " alt="" coords="7851,165,8118,210"/>
-<area shape="poly" id="edge50_Node000002_Node000275" title=" " alt="" coords="5528,94,6012,96,6680,105,7349,123,7628,137,7839,154,7893,165,7888,164,7839,159,7628,142,7349,128,6679,110,6012,102,5528,99"/>
-<area shape="rect" id="Node000277" href="$vtkMRMLCropVolumeParametersNode_8h.html" title=" " alt="" coords="8143,157,8426,218"/>
-<area shape="poly" id="edge51_Node000002_Node000277" title=" " alt="" coords="5527,94,6063,96,6815,104,7574,122,7890,136,8130,154,8145,158,8140,158,8130,159,7890,141,7574,127,6815,109,6063,101,5528,99"/>
-<area shape="rect" id="Node000278" href="$vtkMRMLLayerDMWidgetEventTranslationNode_8h.html" title=" " alt="" coords="8450,157,8722,218"/>
-<area shape="poly" id="edge52_Node000002_Node000278" title=" " alt="" coords="5528,93,6117,93,6958,99,7398,107,7812,118,8168,133,8438,154,8452,158,8447,158,8438,159,8168,139,7812,123,7398,112,6958,105,6117,98,5528,98"/>
-<area shape="rect" id="Node000169" href="$vtkMRMLSegmentEditorNode_8h.html" title=" " alt="" coords="8746,165,9018,210"/>
-<area shape="poly" id="edge53_Node000002_Node000169" title=" " alt="" coords="5527,95,7228,113,8179,131,8528,142,8734,154,8789,165,8784,164,8734,159,8527,147,8179,136,7228,118,5527,100"/>
-<area shape="rect" id="Node000279" href="$vtkMRMLSequenceBrowserNode_8h.html" title=" " alt="" coords="9042,165,9335,210"/>
-<area shape="poly" id="edge54_Node000002_Node000279" title=" " alt="" coords="5527,94,7377,113,8420,130,8803,141,9030,154,9089,165,9083,164,9030,159,8803,147,8420,136,7376,118,5527,100"/>
-<area shape="rect" id="Node000005" href="$vtkSlicerApplicationLogicRequests_8h.html" title=" " alt="" coords="1900,266,2125,311"/>
-<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="2201,215,2069,268,2068,263,2196,216"/>
-<area shape="rect" id="Node000006" href="$vtkSlicerCLIModuleLogic_8h.html" title=" " alt="" coords="2149,266,2369,311"/>
-<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="2267,224,2263,268,2259,264,2263,227"/>
-<area shape="rect" id="Node000008" href="$vtkMRMLLayoutNode_8h.html" title=" " alt="" coords="2674,266,2908,311"/>
-<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="3210,213,2909,269,2908,264,3204,213"/>
-<area shape="rect" id="Node000011" href="$vtkMRMLPlotViewNode_8h.html" title=" " alt="" coords="4045,266,4260,311"/>
-<area shape="poly" id="edge9_Node000010_Node000011" title=" " alt="" coords="3836,211,4062,266,4056,265,3835,217"/>
-<area shape="rect" id="Node000012" href="$vtkMRMLSliceNode_8h.html" title=" " alt="" coords="2932,266,3154,311"/>
-<area shape="poly" id="edge10_Node000010_Node000012" title=" " alt="" coords="3592,206,3166,269,3154,271,3154,266,3165,264,3587,207"/>
-<area shape="rect" id="Node000031" href="$vtkMRMLTableViewNode_8h.html" title=" " alt="" coords="4285,266,4508,311"/>
-<area shape="poly" id="edge12_Node000010_Node000031" title=" " alt="" coords="3841,211,3869,216,3982,232,4071,241,4159,249,4273,264,4287,268,4282,268,4272,269,4159,255,4070,246,3981,237,3868,221,3840,216"/>
-<area shape="rect" id="Node000032" href="$vtkMRMLViewNode_8h.html" title=" " alt="" coords="3178,266,3399,311"/>
-<area shape="poly" id="edge13_Node000010_Node000032" title=" " alt="" coords="3619,213,3385,268,3385,263,3613,214"/>
-<area shape="rect" id="Node000033" href="$vtkMRMLAbstractWidgetRepresentation_8h.html" title=" " alt="" coords="3423,266,3722,311"/>
-<area shape="poly" id="edge14_Node000010_Node000033" title=" " alt="" coords="3683,218,3607,268,3606,263,3678,219"/>
-<area shape="rect" id="Node000044" href="$vtkMRMLLayerDMPipeline_8h.html" title=" " alt="" coords="3746,266,4020,311"/>
-<area shape="poly" id="edge15_Node000010_Node000044" title=" " alt="" coords="3775,216,3852,266,3846,265,3774,221"/>
-<area shape="poly" id="edge11_Node000012_Node000013" title=" " alt="" coords="3169,309,3440,342,3671,369,3665,368,3440,347,3169,314"/>
-<area shape="rect" id="Node000052" href="$vtkMRMLClipModelsNode_8h.html" title=" " alt="" coords="4584,266,4799,311"/>
-<area shape="poly" id="edge17_Node000051_Node000052" title=" " alt="" coords="4128,211,4152,216,4267,233,4358,242,4449,250,4565,264,4586,269,4580,269,4564,269,4448,255,4357,248,4266,239,4151,221,4128,216"/>
-<area shape="rect" id="Node000053" href="$qMRMLClipNodeDisplayWidget_8h.html" title=" " alt="" coords="4822,266,5048,311"/>
-<area shape="poly" id="edge18_Node000051_Node000053" title=" " alt="" coords="4126,211,4152,216,4251,230,4336,238,4481,244,4626,248,4811,264,4825,268,4819,268,4811,269,4626,253,4480,249,4336,243,4251,235,4151,221,4125,216"/>
-<area shape="rect" id="Node000054" href="$qMRMLClipNodeWidget_8h.html" title=" " alt="" coords="5072,266,5297,311"/>
-<area shape="poly" id="edge19_Node000051_Node000054" title=" " alt="" coords="4125,211,4152,216,4289,233,4406,242,4605,245,4805,246,4923,251,5061,264,5074,268,5069,268,5060,269,4922,257,4805,251,4605,251,4405,247,4288,238,4151,221,4125,216"/>
-<area shape="poly" id="edge23_Node000056_Node000005" title=" " alt="" coords="1485,205,1889,264,1902,268,1897,268,1888,269,1485,210"/>
-<area shape="rect" id="Node000057" href="$vtkMRMLFolderDisplayNode_8h.html" title=" " alt="" coords="5,266,236,311"/>
-<area shape="poly" id="edge24_Node000056_Node000057" title=" " alt="" coords="1251,213,1218,221,1071,238,946,246,733,249,520,250,395,256,247,269,237,270,235,265,247,264,394,251,520,245,733,244,946,241,1071,232,1217,216,1245,214"/>
-<area shape="rect" id="Node000058" href="$vtkMRMLMarkupsDisplayNode_8h.html" title=" " alt="" coords="259,266,504,311"/>
-<area shape="poly" id="edge25_Node000056_Node000058" title=" " alt="" coords="1250,213,1218,221,1112,235,1022,243,868,249,714,253,517,269,506,270,505,265,516,264,713,248,868,243,1021,237,1111,229,1217,216,1244,214"/>
-<area shape="rect" id="Node000069" href="$vtkMRMLModelDisplayNode_8h.html" title=" " alt="" coords="528,266,758,311"/>
-<area shape="poly" id="edge26_Node000056_Node000069" title=" " alt="" coords="1248,213,1218,221,1093,238,994,247,896,255,770,269,759,271,758,265,769,264,896,249,994,242,1092,233,1217,216,1242,214"/>
-<area shape="rect" id="Node000077" href="$vtkMRMLSegmentationDisplayNode_8h.html" title=" " alt="" coords="782,266,1064,311"/>
-<area shape="poly" id="edge27_Node000056_Node000077" title=" " alt="" coords="1244,213,1017,268,1016,263,1239,214"/>
-<area shape="rect" id="Node000078" href="$vtkMRMLTransformDisplayNode_8h.html" title=" " alt="" coords="1088,266,1342,311"/>
-<area shape="poly" id="edge28_Node000056_Node000078" title=" " alt="" coords="1311,218,1245,268,1243,264,1306,220"/>
-<area shape="rect" id="Node000080" href="$vtkMRMLVolumeDisplayNode_8h.html" title=" " alt="" coords="1367,266,1605,311"/>
-<area shape="poly" id="edge29_Node000056_Node000080" title=" " alt="" coords="1393,217,1459,266,1453,265,1391,222"/>
-<area shape="rect" id="Node000090" href="$qMRMLScalarsDisplayWidget_8h.html" title=" " alt="" coords="1629,266,1876,311"/>
-<area shape="poly" id="edge30_Node000056_Node000090" title=" " alt="" coords="1453,211,1667,266,1661,266,1453,217"/>
-<area shape="poly" id="edge43_Node000210_Node000005" title=" " alt="" coords="2430,213,2405,221,2126,271,2125,265,2404,216,2425,214"/>
-<area shape="poly" id="edge44_Node000210_Node000087" title=" " alt="" coords="2533,224,2527,268,2523,264,2529,227"/>
-<area shape="poly" id="edge47_Node000242_Node000005" title=" " alt="" coords="2008,223,2012,268,2008,264,2004,227"/>
+<area shape="rect" id="Node000001" title=" " alt="" coords="5060,5,5293,33"/>
+<area shape="rect" id="Node000002" href="$vtkMRMLNode_8h.html" title=" " alt="" coords="5058,81,5295,109"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="5178,47,5179,82,5175,79,5175,51"/>
+<area shape="rect" id="Node000003" href="$vtkDataIOManagerLogic_8h.html" title=" " alt="" coords="866,165,1084,210"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="5040,96,4204,102,2972,111,2346,118,1788,129,1354,142,1200,150,1097,159,1054,167,1053,162,1096,154,1199,145,1353,137,1788,123,2346,113,2972,105,4204,97,5045,96"/>
+<area shape="rect" id="Node000004" href="$vtkMRMLCommandLineModuleNode_8h.html" title=" " alt="" coords="2201,165,2448,210"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="5040,98,4130,120,3502,137,2861,159,2449,181,2448,176,2861,154,3502,132,4130,114,5046,98"/>
+<area shape="rect" id="Node000008" href="$vtkMRMLAbstractLayoutNode_8h.html" title=" " alt="" coords="2873,165,3118,210"/>
+<area shape="poly" id="edge8_Node000002_Node000008" title=" " alt="" coords="5040,99,4331,120,3857,137,3375,159,3119,178,3118,173,3375,154,3857,131,4330,114,5045,99"/>
+<area shape="rect" id="Node000011" href="$vtkMRMLAbstractViewNode_8h.html" title=" " alt="" coords="3387,165,3633,210"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="5040,99,4327,120,3937,137,3775,148,3652,159,3603,167,3602,162,3651,154,3774,142,3936,132,4327,115,5045,98"/>
+<area shape="rect" id="Node000014" href="$vtkMRMLCrosshairNode_8h.html" title=" " alt="" coords="3451,359,3702,404"/>
+<area shape="poly" id="edge23_Node000002_Node000014" title=" " alt="" coords="5040,97,4689,103,4253,112,4048,120,3876,130,3752,143,3715,151,3697,159,3675,190,3673,202,3676,211,3684,219,3697,225,3736,234,3789,237,3852,237,3997,229,4142,222,4207,222,4261,226,4301,235,4316,242,4325,252,4330,264,4328,278,4320,294,4305,313,4275,329,4221,341,4062,361,3874,373,3703,380,3703,374,3874,368,4062,355,4220,336,4273,324,4302,309,4315,292,4323,277,4324,265,4321,255,4313,247,4299,240,4260,231,4206,227,4143,227,3997,235,3852,242,3789,243,3735,239,3695,230,3681,223,3671,214,3668,202,3670,188,3694,155,3713,146,3752,138,3875,125,4048,114,4253,107,4689,97,5046,97"/>
+<area shape="rect" id="Node000052" href="$vtkMRMLClipNode_8h.html" title=" " alt="" coords="3708,165,3923,210"/>
+<area shape="poly" id="edge18_Node000002_Node000052" title=" " alt="" coords="5040,100,4464,122,4157,138,4031,148,3934,159,3893,167,3892,162,3934,154,4031,143,4157,133,4464,116,5045,99"/>
+<area shape="rect" id="Node000056" href="$vtkMRMLCoreTestingMacros_8h.html" title=" " alt="" coords="3946,165,4167,210"/>
+<area shape="poly" id="edge22_Node000002_Node000056" title=" " alt="" coords="5040,97,4870,104,4654,113,4417,131,4180,159,4138,167,4137,162,4179,154,4416,126,4654,108,4870,98,5046,97"/>
+<area shape="rect" id="Node000057" href="$vtkMRMLDisplayNode_8h.html" title=" " alt="" coords="1109,165,1348,210"/>
+<area shape="poly" id="edge24_Node000002_Node000057" title=" " alt="" coords="5040,96,4496,98,3652,105,2646,123,2124,139,1611,159,1349,178,1348,172,1611,154,2123,133,2646,118,3652,99,4496,93,5046,95"/>
+<area shape="rect" id="Node000099" href="$vtkMRMLHierarchyNode_8h.html" title=" " alt="" coords="4191,165,4445,210"/>
+<area shape="poly" id="edge32_Node000002_Node000099" title=" " alt="" coords="5046,102,4772,124,4614,139,4457,159,4412,167,4411,162,4456,154,4613,134,4772,119,5041,103"/>
+<area shape="rect" id="Node000104" href="$vtkMRMLInteractionNode_8h.html" title=" " alt="" coords="4469,165,4730,210"/>
+<area shape="poly" id="edge33_Node000002_Node000104" title=" " alt="" coords="5055,111,4903,134,4741,159,4699,167,4698,162,4740,154,4903,129,5050,111"/>
+<area shape="rect" id="Node000105" href="$vtkMRMLMeasurement_8h.html" title=" " alt="" coords="4753,174,5046,201"/>
+<area shape="poly" id="edge34_Node000002_Node000105" title=" " alt="" coords="5125,113,4940,176,4939,170,5119,114"/>
+<area shape="rect" id="Node000127" href="$vtkMRMLPlotChartNode_8h.html" title=" " alt="" coords="5069,165,5284,210"/>
+<area shape="poly" id="edge35_Node000002_Node000127" title=" " alt="" coords="5179,122,5179,166,5175,163,5175,126"/>
+<area shape="rect" id="Node000128" href="$vtkMRMLPlotSeriesNode_8h.html" title=" " alt="" coords="5309,165,5524,210"/>
+<area shape="poly" id="edge36_Node000002_Node000128" title=" " alt="" coords="5226,112,5362,165,5356,164,5225,117"/>
+<area shape="rect" id="Node000129" href="$vtkMRMLROIListNode_8h.html" title=" " alt="" coords="5548,165,5784,210"/>
+<area shape="poly" id="edge37_Node000002_Node000129" title=" " alt="" coords="5279,109,5537,154,5577,165,5572,164,5536,159,5278,114"/>
+<area shape="rect" id="Node000130" href="$vtkMRMLScriptedModuleNode_8h.html" title=" " alt="" coords="5808,165,6052,210"/>
+<area shape="poly" id="edge38_Node000002_Node000130" title=" " alt="" coords="5311,102,5539,121,5668,136,5797,154,5842,165,5837,164,5796,159,5668,141,5538,127,5310,107"/>
+<area shape="rect" id="Node000131" href="$vtkMRMLSelectionNode_8h.html" title=" " alt="" coords="6076,165,6326,210"/>
+<area shape="poly" id="edge39_Node000002_Node000131" title=" " alt="" coords="5310,97,5653,113,5858,130,6064,154,6111,165,6106,164,6063,159,5858,135,5652,119,5310,102"/>
+<area shape="rect" id="Node000132" href="$vtkMRMLSliceCompositeNode_8h.html" title=" " alt="" coords="6350,165,6571,210"/>
+<area shape="poly" id="edge40_Node000002_Node000132" title=" " alt="" coords="5310,93,5511,95,5767,103,6052,122,6197,136,6338,154,6383,165,6377,164,6338,159,6196,141,6052,127,5767,109,5511,100,5311,98"/>
+<area shape="rect" id="Node000162" href="$vtkMRMLSnapshotClipNode_8h.html" title=" " alt="" coords="6596,165,6846,210"/>
+<area shape="poly" id="edge41_Node000002_Node000162" title=" " alt="" coords="5310,96,5968,116,6324,133,6471,143,6584,154,6633,165,6628,164,6583,159,6471,148,6324,138,5968,121,5310,102"/>
+<area shape="rect" id="Node000163" href="$vtkMRMLStorableNode_8h.html" title=" " alt="" coords="6870,165,7115,210"/>
+<area shape="poly" id="edge42_Node000002_Node000163" title=" " alt="" coords="5310,95,5655,101,6101,112,6539,130,6720,141,6858,154,6907,165,6902,164,6858,159,6720,146,6538,135,6101,118,5655,106,5310,101"/>
+<area shape="rect" id="Node000211" href="$vtkMRMLStorageNode_8h.html" title=" " alt="" coords="1886,165,2126,210"/>
+<area shape="poly" id="edge43_Node000002_Node000211" title=" " alt="" coords="5040,98,3497,119,2643,137,2330,147,2145,159,2096,167,2095,162,2144,154,2330,142,2643,131,3497,114,5046,97"/>
+<area shape="rect" id="Node000088" href="$vtkMRMLStreamingVolumeNode_8h.html" title=" " alt="" coords="1879,266,2136,311"/>
+<area shape="poly" id="edge46_Node000002_Node000088" title=" " alt="" coords="5040,96,4377,99,3453,105,3000,112,2610,123,2326,139,2236,148,2190,159,2173,171,2164,186,2155,203,2140,220,2101,247,2060,268,2058,263,2098,243,2136,216,2151,200,2159,184,2169,168,2188,154,2235,143,2325,133,2610,118,3000,107,3453,99,4377,93,5046,96"/>
+<area shape="rect" id="Node000243" href="$vtkMRMLSubjectHierarchyNode_8h.html" title=" " alt="" coords="1623,165,1861,210"/>
+<area shape="poly" id="edge47_Node000002_Node000243" title=" " alt="" coords="5040,97,4349,105,3361,117,2422,135,2078,146,1874,159,1828,167,1827,162,1874,154,2078,141,2422,129,3361,111,4349,100,5046,97"/>
+<area shape="rect" id="Node000272" href="$vtkMRMLUnitNode_8h.html" title=" " alt="" coords="7139,165,7356,210"/>
+<area shape="poly" id="edge49_Node000002_Node000272" title=" " alt="" coords="5310,94,5705,97,6229,107,6748,125,6964,138,7128,154,7172,165,7167,164,7127,159,6963,143,6748,130,6229,112,5705,103,5310,99"/>
+<area shape="rect" id="Node000273" href="$vtkMRMLInteractionWidget_8h.html" title=" " alt="" coords="7381,165,7610,210"/>
+<area shape="poly" id="edge50_Node000002_Node000273" title=" " alt="" coords="5310,94,5749,96,6343,105,6936,123,7182,137,7369,154,7416,165,7411,164,7368,159,7182,142,6936,128,6343,110,5749,102,5310,99"/>
+<area shape="rect" id="Node000276" href="$qMRMLCheckableNodeComboBox_8h.html" title=" " alt="" coords="7634,165,7901,210"/>
+<area shape="poly" id="edge51_Node000002_Node000276" title=" " alt="" coords="5310,94,5795,96,6462,105,7132,123,7411,137,7622,154,7676,165,7670,164,7622,159,7410,142,7132,128,6462,110,5795,102,5311,99"/>
+<area shape="rect" id="Node000278" href="$vtkMRMLCropVolumeParametersNode_8h.html" title=" " alt="" coords="7926,157,8209,218"/>
+<area shape="poly" id="edge52_Node000002_Node000278" title=" " alt="" coords="5310,94,5846,96,6598,104,7357,122,7673,136,7913,154,7928,158,7922,158,7912,159,7673,141,7356,127,6598,109,5846,101,5310,99"/>
+<area shape="rect" id="Node000279" href="$vtkMRMLLayerDMWidgetEventTranslationNode_8h.html" title=" " alt="" coords="8233,157,8504,218"/>
+<area shape="poly" id="edge53_Node000002_Node000279" title=" " alt="" coords="5311,93,5900,93,6741,99,7181,107,7595,118,7951,133,8221,154,8235,158,8230,158,8220,159,7951,139,7595,123,7181,112,6741,105,5900,98,5311,98"/>
+<area shape="rect" id="Node000170" href="$vtkMRMLSegmentEditorNode_8h.html" title=" " alt="" coords="8528,165,8801,210"/>
+<area shape="poly" id="edge54_Node000002_Node000170" title=" " alt="" coords="5310,95,7011,113,7962,131,8310,142,8517,154,8572,165,8566,164,8516,159,8310,147,7962,136,7011,118,5310,100"/>
+<area shape="rect" id="Node000280" href="$vtkMRMLSequenceBrowserNode_8h.html" title=" " alt="" coords="8825,165,9118,210"/>
+<area shape="poly" id="edge55_Node000002_Node000280" title=" " alt="" coords="5310,94,7159,113,8203,130,8586,141,8813,154,8872,165,8866,164,8812,159,8586,147,8203,136,7159,118,5310,100"/>
+<area shape="rect" id="Node000005" href="$vtkSlicerApplicationLogicRequests_8h.html" title=" " alt="" coords="1629,266,1855,311"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="2188,212,1866,269,1855,271,1855,266,1866,264,2183,213"/>
+<area shape="rect" id="Node000006" href="$vtkSlicerCLIExecution_8h.html" title=" " alt="" coords="2125,368,2372,395"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="2254,217,2224,241,2202,268,2197,280,2196,293,2205,321,2220,346,2238,368,2233,366,2216,349,2200,323,2191,294,2192,279,2197,265,2220,237,2249,219"/>
+<area shape="rect" id="Node000007" href="$vtkSlicerCLIModuleLogic_8h.html" title=" " alt="" coords="2212,266,2432,311"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="2326,223,2325,268,2321,264,2322,227"/>
+<area shape="poly" id="edge7_Node000007_Node000006" title=" " alt="" coords="2298,322,2261,369,2258,365,2293,324"/>
+<area shape="rect" id="Node000009" href="$vtkMRMLLayoutNode_8h.html" title=" " alt="" coords="2457,266,2691,311"/>
+<area shape="poly" id="edge9_Node000008_Node000009" title=" " alt="" coords="2891,214,2667,268,2666,263,2885,214"/>
+<area shape="rect" id="Node000012" href="$vtkMRMLPlotViewNode_8h.html" title=" " alt="" coords="3828,266,4043,311"/>
+<area shape="poly" id="edge11_Node000011_Node000012" title=" " alt="" coords="3618,211,3845,266,3839,265,3618,217"/>
+<area shape="rect" id="Node000013" href="$vtkMRMLSliceNode_8h.html" title=" " alt="" coords="2715,266,2937,311"/>
+<area shape="poly" id="edge12_Node000011_Node000013" title=" " alt="" coords="3375,206,2949,269,2937,271,2937,266,2948,264,3370,207"/>
+<area shape="rect" id="Node000032" href="$vtkMRMLTableViewNode_8h.html" title=" " alt="" coords="4068,266,4291,311"/>
+<area shape="poly" id="edge14_Node000011_Node000032" title=" " alt="" coords="3623,211,3652,216,3765,232,3853,241,3942,249,4056,264,4070,268,4065,268,4055,269,3942,255,3853,246,3764,237,3651,221,3623,216"/>
+<area shape="rect" id="Node000033" href="$vtkMRMLViewNode_8h.html" title=" " alt="" coords="2961,266,3182,311"/>
+<area shape="poly" id="edge15_Node000011_Node000033" title=" " alt="" coords="3401,213,3168,268,3167,263,3396,214"/>
+<area shape="rect" id="Node000034" href="$vtkMRMLAbstractWidgetRepresentation_8h.html" title=" " alt="" coords="3206,266,3504,311"/>
+<area shape="poly" id="edge16_Node000011_Node000034" title=" " alt="" coords="3466,218,3390,268,3388,263,3461,219"/>
+<area shape="rect" id="Node000045" href="$vtkMRMLLayerDMPipeline_8h.html" title=" " alt="" coords="3529,266,3803,311"/>
+<area shape="poly" id="edge17_Node000011_Node000045" title=" " alt="" coords="3558,216,3634,266,3629,265,3556,221"/>
+<area shape="poly" id="edge13_Node000013_Node000014" title=" " alt="" coords="2952,309,3223,342,3453,369,3448,368,3222,347,2951,314"/>
+<area shape="rect" id="Node000053" href="$vtkMRMLClipModelsNode_8h.html" title=" " alt="" coords="4366,266,4582,311"/>
+<area shape="poly" id="edge19_Node000052_Node000053" title=" " alt="" coords="3911,211,3934,216,4050,233,4140,242,4231,250,4348,264,4369,269,4363,269,4347,269,4231,255,4140,248,4049,239,3934,221,3911,216"/>
+<area shape="rect" id="Node000054" href="$qMRMLClipNodeDisplayWidget_8h.html" title=" " alt="" coords="4605,266,4831,311"/>
+<area shape="poly" id="edge20_Node000052_Node000054" title=" " alt="" coords="3909,211,3934,216,4034,230,4119,238,4264,244,4409,248,4594,264,4608,268,4602,268,4594,269,4408,253,4263,249,4118,243,4033,235,3934,221,3908,216"/>
+<area shape="rect" id="Node000055" href="$qMRMLClipNodeWidget_8h.html" title=" " alt="" coords="4855,266,5080,311"/>
+<area shape="poly" id="edge21_Node000052_Node000055" title=" " alt="" coords="3908,211,3934,216,4072,233,4189,242,4388,245,4588,246,4705,251,4844,264,4857,268,4852,268,4843,269,4705,257,4588,251,4388,251,4188,247,4071,238,3934,221,3908,216"/>
+<area shape="poly" id="edge25_Node000057_Node000005" title=" " alt="" coords="1356,211,1632,266,1627,266,1356,216"/>
+<area shape="rect" id="Node000058" href="$vtkMRMLFolderDisplayNode_8h.html" title=" " alt="" coords="852,266,1082,311"/>
+<area shape="poly" id="edge26_Node000057_Node000058" title=" " alt="" coords="1160,215,1025,268,1024,263,1154,216"/>
+<area shape="rect" id="Node000059" href="$vtkMRMLMarkupsDisplayNode_8h.html" title=" " alt="" coords="1106,266,1351,311"/>
+<area shape="poly" id="edge27_Node000057_Node000059" title=" " alt="" coords="1230,223,1231,268,1227,264,1227,227"/>
+<area shape="rect" id="Node000070" href="$vtkMRMLModelDisplayNode_8h.html" title=" " alt="" coords="1375,266,1605,311"/>
+<area shape="poly" id="edge28_Node000057_Node000070" title=" " alt="" coords="1301,213,1435,266,1430,266,1300,218"/>
+<area shape="rect" id="Node000078" href="$vtkMRMLSegmentationDisplayNode_8h.html" title=" " alt="" coords="5,266,287,311"/>
+<area shape="poly" id="edge29_Node000057_Node000078" title=" " alt="" coords="1123,214,1097,221,976,236,874,245,699,251,524,254,421,259,300,269,288,270,286,265,299,264,420,254,523,248,699,245,873,239,976,231,1096,216,1129,213"/>
+<area shape="rect" id="Node000079" href="$vtkMRMLTransformDisplayNode_8h.html" title=" " alt="" coords="311,266,565,311"/>
+<area shape="poly" id="edge30_Node000057_Node000079" title=" " alt="" coords="1127,213,1097,221,952,240,838,248,724,255,578,269,566,270,565,265,578,264,724,249,838,243,951,234,1096,216,1121,214"/>
+<area shape="rect" id="Node000081" href="$vtkMRMLVolumeDisplayNode_8h.html" title=" " alt="" coords="590,266,828,311"/>
+<area shape="poly" id="edge31_Node000057_Node000081" title=" " alt="" coords="1122,213,1097,221,829,270,828,265,1096,216,1117,214"/>
+<area shape="poly" id="edge44_Node000211_Node000005" title=" " alt="" coords="1937,215,1800,268,1799,263,1932,216"/>
+<area shape="poly" id="edge45_Node000211_Node000088" title=" " alt="" coords="2008,223,2009,268,2005,264,2005,227"/>
+<area shape="poly" id="edge48_Node000243_Node000005" title=" " alt="" coords="1744,223,1744,268,1740,264,1740,227"/>
 </map>
