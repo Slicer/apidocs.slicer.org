@@ -180,6 +180,9 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a33eeccc04b15d05fa183038354fd2a73"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3a82a343f798f95971a54c984f72e5fa" id="r_a3a82a343f798f95971a54c984f72e5fa"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a3a82a343f798f95971a54c984f72e5fa">RemoveTranslationEvent</a> (unsigned long widgetEvent)</td></tr>
 <tr class="separator:a3a82a343f798f95971a54c984f72e5fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a47914e17f550c015de557cbba67c4a0e" id="r_a47914e17f550c015de557cbba67c4a0e"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a47914e17f550c015de557cbba67c4a0e">Reset</a> (<a class="el" href="classvtkMRMLNode.html">vtkMRMLNode</a> *defaultNode) override</td></tr>
+<tr class="memdesc:a47914e17f550c015de557cbba67c4a0e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Keep runtime event translations for singleton nodes when the scene clears.  <br /></td></tr>
+<tr class="separator:a47914e17f550c015de557cbba67c4a0e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a44bf507696e1a773c738b9741ca22781" id="r_a44bf507696e1a773c738b9741ca22781"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#a44bf507696e1a773c738b9741ca22781">SetTranslation</a> (int widgetState, unsigned long interactionEvent, unsigned long widgetEvent, int modifier=vtkEvent::NoModifier)</td></tr>
 <tr class="memdesc:a44bf507696e1a773c738b9741ca22781"><td class="mdescLeft">&#160;</td><td class="mdescRight">Set translation for mouse click events.  <br /></td></tr>
 <tr class="separator:a44bf507696e1a773c738b9741ca22781"><td class="memSeparator" colspan="2">&#160;</td></tr>
@@ -384,9 +387,6 @@ Public Member Functions</h2></td></tr>
 <tr class="separator:a404aa52bcbb085bacbbcfda0066835f4 inherit pub_methods_classvtkMRMLNode"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ada7466223ae40ba256a72077675ead68 inherit pub_methods_classvtkMRMLNode" id="r_ada7466223ae40ba256a72077675ead68"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLNode.html#ada7466223ae40ba256a72077675ead68">RemoveNthNodeReferenceProperty</a> (const std::string &amp;referenceRole, int n, const std::string &amp;propertyName)</td></tr>
 <tr class="separator:ada7466223ae40ba256a72077675ead68 inherit pub_methods_classvtkMRMLNode"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a511664675c1c82bad9d2d592bcb75d72 inherit pub_methods_classvtkMRMLNode" id="r_a511664675c1c82bad9d2d592bcb75d72"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLNode.html#a511664675c1c82bad9d2d592bcb75d72">Reset</a> (<a class="el" href="classvtkMRMLNode.html">vtkMRMLNode</a> *defaultNode)</td></tr>
-<tr class="memdesc:a511664675c1c82bad9d2d592bcb75d72 inherit pub_methods_classvtkMRMLNode"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reset node attributes to the initial state as defined in the constructor or the passed default node.  <br /></td></tr>
-<tr class="separator:a511664675c1c82bad9d2d592bcb75d72 inherit pub_methods_classvtkMRMLNode"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a0af77aa5835a1ebbd4e597cc959022cd inherit pub_methods_classvtkMRMLNode" id="r_a0af77aa5835a1ebbd4e597cc959022cd"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLNode.html#a0af77aa5835a1ebbd4e597cc959022cd">SaveWithSceneOff</a> ()</td></tr>
 <tr class="separator:a0af77aa5835a1ebbd4e597cc959022cd inherit pub_methods_classvtkMRMLNode"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a8cbae00b1a6adc3ef4013c8b698607d7 inherit pub_methods_classvtkMRMLNode" id="r_a8cbae00b1a6adc3ef4013c8b698607d7"><td class="memItemLeft" align="right" valign="top">virtual void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classvtkMRMLNode.html#a8cbae00b1a6adc3ef4013c8b698607d7">SaveWithSceneOn</a> ()</td></tr>
@@ -1130,6 +1130,35 @@ Additional Inherited Members</h2></td></tr>
 
 </div>
 </div>
+<a id="a47914e17f550c015de557cbba67c4a0e" name="a47914e17f550c015de557cbba67c4a0e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a47914e17f550c015de557cbba67c4a0e">&#9670;&#160;</a></span>Reset()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void vtkMRMLLayerDMWidgetEventTranslationNode::Reset </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="classvtkMRMLNode.html">vtkMRMLNode</a> *</td>          <td class="paramname"><span class="paramname"><em>defaultNode</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel override">override</span><span class="mlabel virtual">virtual</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Keep runtime event translations for singleton nodes when the scene clears. </p>
+
+<p>Reimplemented from <a class="el" href="classvtkMRMLNode.html#a511664675c1c82bad9d2d592bcb75d72">vtkMRMLNode</a>.</p>
+
+</div>
+</div>
 <a id="a552ae4df8a4887050a0e9643cdfa5a5e" name="a552ae4df8a4887050a0e9643cdfa5a5e"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a552ae4df8a4887050a0e9643cdfa5a5e">&#9670;&#160;</a></span>SafeDownCast()</h2>
 
@@ -1361,7 +1390,7 @@ Additional Inherited Members</h2></td></tr>
 </div><!-- contents -->
 <!-- start footer part -->
 <hr class="footer"/><address class="footer"><small>
-Generated on Sat Jan 2 2027 03:40:31 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
+Generated on Sat Jan 2 2027 13:00:04 for Slicer by&#160;<a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.13.0
 </small></address>
 </div><!-- doc-content -->
 </body>
